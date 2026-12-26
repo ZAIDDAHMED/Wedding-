@@ -1,0 +1,1782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#5a0f1c" />
+  <title>Mohammed Aman weds. Kehqasha Bano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --red-deep: #5a0f1c;
+      --red: #781728;
+      --red-soft: #962639;
+      --ivory: #fbf6ee;
+      --ivory-pure: #fffcf7;
+      --ivory-warm: #f2e8da;
+      --blush: #ecc8c6;
+      --blush-deep: #d69c9a;
+      --blush-pale: #f7e4e2;
+      --ink: #43121a;
+      --ink-muted: #76444c;
+      --paper-shadow: 0 10px 24px rgba(58, 10, 18, 0.2), 0 2px 6px rgba(58, 10, 18, 0.14);
+      --cut-shadow: 0 4px 10px rgba(67, 18, 26, 0.14), inset 0 1px 0 rgba(255, 252, 247, 0.8);
+      --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --script: "Great Vibes", "Cormorant Garamond", Georgia, serif;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      background: radial-gradient(circle at 50% 0%, #6d1424 0%, #3d0912 65%, #2b050b 100%);
+      color: var(--ink);
+      font-family: var(--sans);
+      min-height: 100dvh;
+    }
+
+    /* Centered 360px phone frame */
+    .phone-shell {
+      position: relative;
+      width: 100%;
+      max-width: 360px;
+      margin: 0 auto;
+      min-height: 100dvh;
+      background: var(--red-deep);
+      box-shadow: 0 0 48px rgba(0, 0, 0, 0.45);
+      overflow: hidden;
+    }
+
+    /* Subtle paper grain overlay */
+    .phone-shell::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 360px;
+      pointer-events: none;
+      z-index: 40;
+      opacity: 0.04;
+      background-image: radial-gradient(var(--ink) 0.7px, transparent 0.7px);
+      background-size: 6px 6px;
+    }
+
+    /* ================= COVER ENVELOPE ================= */
+    .cover-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      background: radial-gradient(circle at 50% 42%, #741727 0%, #460a14 70%, #2d060d 100%);
+      transition: opacity 0.75s ease, visibility 0.75s ease;
+    }
+
+    .cover-overlay.is-hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .cover-frame {
+      width: 100%;
+      max-width: 324px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .cover-floral-top {
+      width: 168px;
+      height: auto;
+      opacity: 0.92;
+      filter: drop-shadow(0 4px 10px rgba(0,0,0,0.28));
+    }
+
+    .envelope-btn {
+      appearance: none;
+      border: 0;
+      padding: 0;
+      background: transparent;
+      width: 100%;
+      max-width: 308px;
+      aspect-ratio: 308 / 212;
+      position: relative;
+      cursor: pointer;
+      perspective: 960px;
+      display: block;
+      outline: none;
+      touch-action: manipulation;
+    }
+
+    .envelope-btn:focus-visible .env-shadow {
+      box-shadow: 0 0 0 3px var(--blush), 0 22px 44px rgba(0,0,0,0.45);
+    }
+
+    .env-shadow {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 6px;
+      box-shadow: 0 22px 44px rgba(15, 2, 5, 0.55), 0 6px 14px rgba(15, 2, 5, 0.35);
+      background: #470c16;
+      transform-style: preserve-3d;
+    }
+
+    /* Inner letter peeking up on open */
+    .env-letter {
+      position: absolute;
+      left: 6%;
+      right: 6%;
+      top: 8%;
+      bottom: 8%;
+      z-index: 2;
+      background: var(--ivory-pure);
+      border-radius: 4px;
+      border: 1px solid rgba(120, 23, 40, 0.18);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding-top: 18px;
+      transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.25s;
+    }
+
+    .env-letter-line {
+      width: 72%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--blush-deep), transparent);
+      margin-bottom: 10px;
+    }
+
+    .env-letter-text {
+      font-family: var(--serif);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--red);
+      text-align: center;
+      line-height: 1.35;
+      padding: 0 10px;
+    }
+
+    .env-letter-script {
+      font-family: var(--script);
+      font-size: 18px;
+      color: var(--blush-deep);
+      display: block;
+      text-transform: none;
+      letter-spacing: 0;
+      font-weight: 400;
+      margin: 2px 0;
+    }
+
+    /* Side and bottom flaps */
+    .env-pocket {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      pointer-events: none;
+    }
+
+    /* Top flap */
+    .env-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 62%;
+      z-index: 6;
+      transform-origin: top center;
+      transform-style: preserve-3d;
+      transition: transform 0.78s cubic-bezier(0.35, 0.05, 0.2, 1);
+      pointer-events: none;
+    }
+
+    .env-flap-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+
+    .env-flap-back {
+      transform: rotateX(180deg);
+    }
+
+    /* Wax seal centered */
+    .wax-seal {
+      position: absolute;
+      left: 50%;
+      top: 56%;
+      transform: translate(-50%, -50%);
+      z-index: 8;
+      width: 66px;
+      height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.42s ease, opacity 0.35s ease;
+      filter: drop-shadow(0 6px 10px rgba(24, 3, 7, 0.5));
+      animation: sealPulse 2.6s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes sealPulse {
+      0%, 100% { transform: translate(-50%, -50%) scale(1); }
+      50% { transform: translate(-50%, -50%) scale(1.05); }
+    }
+
+    /* Open state */
+    .cover-overlay.is-open .wax-seal {
+      animation: none;
+      transform: translate(-50%, -50%) scale(0.55);
+      opacity: 0;
+    }
+
+    .cover-overlay.is-open .env-flap {
+      transform: rotateX(176deg);
+      z-index: 1;
+    }
+
+    .cover-overlay.is-open .env-letter {
+      transform: translateY(-48px);
+    }
+
+    .cover-hint {
+      font-family: var(--serif);
+      font-size: 16px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      opacity: 0.92;
+      margin: 0;
+      text-align: center;
+      transition: opacity 0.3s ease;
+    }
+
+    .cover-overlay.is-open .cover-hint {
+      opacity: 0;
+    }
+
+    /* Petals layer */
+    .petals-layer {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 360px;
+      pointer-events: none;
+      z-index: 1200;
+      overflow: hidden;
+      display: none;
+    }
+
+    .petals-layer.is-active {
+      display: block;
+    }
+
+    .petal {
+      position: absolute;
+      top: -40px;
+      opacity: 0;
+      will-change: transform, opacity;
+      animation: petalFall var(--dur, 3s) cubic-bezier(0.25, 0.1, 0.25, 1) var(--delay, 0s) forwards;
+    }
+
+    @keyframes petalFall {
+      0% {
+        opacity: 0;
+        transform: translate3d(0, 0, 0) rotate(0deg) scale(var(--scale, 1));
+      }
+      12% { opacity: 0.96; }
+      85% { opacity: 0.9; }
+      100% {
+        opacity: 0;
+        transform: translate3d(var(--drift, 40px), calc(100dvh + 80px), 0) rotate(var(--rot, 240deg)) scale(var(--scale, 1));
+      }
+    }
+
+    /* ================= MAIN INVITATION ================= */
+    .invite-main {
+      opacity: 1;
+      padding: 14px 12px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    /* Layered cut-paper hero */
+    .paper-layer-blush {
+      position: relative;
+      background: linear-gradient(165deg, var(--blush-pale) 0%, var(--blush) 100%);
+      border-radius: 170px 170px 22px 22px;
+      padding: 10px 10px 12px;
+      box-shadow: var(--paper-shadow);
+    }
+
+    .paper-layer-red-rim {
+      position: relative;
+      background: var(--red);
+      border-radius: 160px 160px 18px 18px;
+      padding: 6px;
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.22);
+    }
+
+    .hero-card {
+      position: relative;
+      background: linear-gradient(180deg, var(--ivory-pure) 0%, var(--ivory) 68%, var(--ivory-warm) 100%);
+      border-radius: 154px 154px 14px 14px;
+      padding: 46px 18px 28px;
+      text-align: center;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(58, 10, 18, 0.16);
+    }
+
+    .hero-card::after {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border: 1px solid rgba(120, 23, 40, 0.2);
+      border-radius: 148px 148px 10px 10px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero-flower-top {
+      position: absolute;
+      top: -6px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 176px;
+      height: auto;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .hero-corner-bl,
+    .hero-corner-br {
+      position: absolute;
+      bottom: -4px;
+      width: 82px;
+      height: auto;
+      pointer-events: none;
+      opacity: 0.9;
+      z-index: 1;
+    }
+    .hero-corner-bl { left: -6px; }
+    .hero-corner-br { right: -6px; transform: scaleX(-1); }
+
+    .eyebrow {
+      font-family: var(--serif);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--red-soft);
+      margin: 6px 0 12px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .couple-names {
+      margin: 0;
+      position: relative;
+      z-index: 2;
+    }
+
+    .name-big {
+      display: block;
+      font-family: var(--serif);
+      font-size: 36px;
+      font-weight: 700;
+      line-height: 0.98;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--red-deep);
+      text-shadow: 0 1px 0 rgba(255,255,255,0.85);
+    }
+
+    .weds-word {
+      display: block;
+      font-family: var(--script);
+      font-size: 34px;
+      font-weight: 400;
+      color: var(--red-soft);
+      line-height: 1;
+      margin: 6px 0 4px;
+    }
+
+    .divider-floral {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 18px auto 16px;
+      width: 82%;
+      position: relative;
+      z-index: 2;
+    }
+
+    .divider-floral span {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--blush-deep), var(--red-soft));
+    }
+
+    .divider-floral span:last-child {
+      background: linear-gradient(90deg, var(--red-soft), var(--blush-deep), transparent);
+    }
+
+    /* Interactive Date & Venue Cut-Paper Strips */
+    .tap-strip {
+      width: 100%;
+      position: relative;
+      z-index: 10;
+      pointer-events: auto;
+      touch-action: manipulation;
+      appearance: none;
+      border: 1px solid rgba(120, 23, 40, 0.24);
+      background: var(--ivory-pure);
+      border-radius: 14px;
+      padding: 13px 14px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
+      text-decoration: none;
+      color: var(--ink);
+      cursor: pointer;
+      box-shadow: var(--cut-shadow);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+
+    .tap-strip:active {
+      transform: translateY(1px) scale(0.99);
+      box-shadow: 0 2px 5px rgba(67, 18, 26, 0.14);
+    }
+
+    .tap-strip * {
+      pointer-events: none;
+    }
+
+    .strip-icon {
+      flex: 0 0 40px;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--blush-pale);
+      border: 1px solid var(--blush-deep);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--red-deep);
+    }
+
+    .strip-icon svg {
+      width: 20px;
+      height: 20px;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .strip-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .strip-title {
+      font-family: var(--serif);
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--red-deep);
+      display: block;
+    }
+
+    .strip-sub {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+      display: block;
+    }
+
+    .strip-pill {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--red);
+      background: var(--blush-pale);
+      padding: 5px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(120, 23, 40, 0.16);
+      white-space: nowrap;
+    }
+
+    /* ================= SECTION CARDS ================= */
+    .paper-section {
+      position: relative;
+      background: linear-gradient(175deg, var(--ivory-pure) 0%, var(--ivory) 100%);
+      border-radius: 20px;
+      padding: 22px 16px;
+      box-shadow: var(--paper-shadow);
+      border: 1px solid rgba(236, 200, 198, 0.7);
+      overflow: hidden;
+    }
+
+    .paper-section.blush-surface {
+      background: linear-gradient(175deg, var(--blush-pale) 0%, var(--blush) 100%);
+      border-color: rgba(255, 252, 247, 0.65);
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 14px;
+    }
+
+    .section-kicker {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--red-soft);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .section-title {
+      font-family: var(--serif);
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--red-deep);
+      margin: 0;
+      line-height: 1.05;
+    }
+
+    /* ================= SWIPE EVENT CARDS ================= */
+    .cards-wrap {
+      position: relative;
+      margin: 0 -16px;
+    }
+
+    .cards-track {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      padding: 4px 18px 12px;
+      scrollbar-width: none;
+    }
+
+    .cards-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    .event-card {
+      flex: 0 0 86%;
+      scroll-snap-align: center;
+      scroll-snap-stop: always;
+      background: var(--ivory-pure);
+      border-radius: 18px;
+      border: 1px solid rgba(120, 23, 40, 0.2);
+      padding: 22px 18px 20px;
+      text-align: center;
+      position: relative;
+      box-shadow: var(--cut-shadow);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 214px;
+    }
+
+    .event-card::before {
+      content: "";
+      position: absolute;
+      inset: 7px;
+      border-radius: 12px;
+      border: 1px dashed rgba(214, 156, 154, 0.75);
+      pointer-events: none;
+    }
+
+    .event-card.featured {
+      background: linear-gradient(160deg, var(--red) 0%, var(--red-deep) 100%);
+      color: var(--ivory-pure);
+      border-color: var(--blush);
+    }
+
+    .event-card.featured::before {
+      border-color: rgba(236, 200, 198, 0.45);
+    }
+
+    .card-badge {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--red);
+      background: var(--blush-pale);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .event-card.featured .card-badge {
+      background: rgba(251, 246, 238, 0.16);
+      color: var(--blush-pale);
+      border: 1px solid rgba(236, 200, 198, 0.4);
+    }
+
+    .event-name {
+      font-family: var(--serif);
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin: 0 0 6px;
+      line-height: 1.05;
+      color: var(--red-deep);
+      position: relative;
+      z-index: 1;
+    }
+
+    .event-card.featured .event-name {
+      color: var(--ivory-pure);
+    }
+
+    .event-meta {
+      font-family: var(--serif);
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--ink);
+      margin: 2px 0;
+      line-height: 1.3;
+      position: relative;
+      z-index: 1;
+    }
+
+    .event-card.featured .event-meta {
+      color: var(--ivory);
+    }
+
+    .event-time {
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin: 2px 0 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .event-card.featured .event-time {
+      color: var(--blush);
+    }
+
+    .card-action {
+      position: relative;
+      z-index: 5;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-decoration: none;
+      appearance: none;
+      border: 1px solid var(--red);
+      background: var(--red);
+      color: var(--ivory-pure);
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      padding: 9px 15px;
+      border-radius: 999px;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .card-action svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      pointer-events: none;
+    }
+
+    .event-card.featured .card-action {
+      background: var(--ivory);
+      color: var(--red-deep);
+      border-color: var(--ivory);
+    }
+
+    .deck-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 4px;
+    }
+
+    .deck-arrow {
+      appearance: none;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: 1px solid rgba(120, 23, 40, 0.25);
+      background: var(--ivory-pure);
+      color: var(--red-deep);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 15px;
+      line-height: 1;
+      touch-action: manipulation;
+    }
+
+    .deck-dots {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .deck-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: rgba(120, 23, 40, 0.26);
+      border: 0;
+      padding: 0;
+      cursor: pointer;
+      transition: width 0.2s ease, background 0.2s ease;
+    }
+
+    .deck-dot.is-active {
+      width: 20px;
+      background: var(--red);
+    }
+
+    .swipe-hint {
+      text-align: center;
+      font-size: 11px;
+      color: var(--ink-muted);
+      margin: 6px 0 0;
+      letter-spacing: 0.04em;
+    }
+
+    /* ================= RSVP FORM ================= */
+    .rsvp-inner {
+      background: var(--ivory-pure);
+      border-radius: 16px;
+      padding: 18px 14px;
+      border: 1px solid rgba(120, 23, 40, 0.16);
+      box-shadow: var(--cut-shadow);
+    }
+
+    .field-group {
+      margin-bottom: 14px;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 6px;
+    }
+
+    .text-input {
+      width: 100%;
+      appearance: none;
+      border: 1px solid rgba(120, 23, 40, 0.28);
+      background: var(--ivory);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 15px;
+      padding: 11px 12px;
+      border-radius: 10px;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .text-input::placeholder {
+      color: #a07d82;
+    }
+
+    .text-input:focus {
+      border-color: var(--red);
+      box-shadow: 0 0 0 3px rgba(120, 23, 40, 0.12);
+    }
+
+    /* Yes / No segmented pills */
+    .choice-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .choice-pill {
+      position: relative;
+      display: block;
+      cursor: pointer;
+    }
+
+    .choice-pill input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .choice-face {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 10px;
+      border-radius: 10px;
+      border: 1px solid rgba(120, 23, 40, 0.25);
+      background: var(--ivory);
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 600;
+      transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+      touch-action: manipulation;
+    }
+
+    .choice-pill input:checked + .choice-face {
+      background: var(--red);
+      color: var(--ivory-pure);
+      border-color: var(--red-deep);
+      box-shadow: 0 3px 10px rgba(90, 15, 28, 0.25);
+    }
+
+    .choice-pill input:focus-visible + .choice-face {
+      box-shadow: 0 0 0 3px rgba(120, 23, 40, 0.25);
+    }
+
+    /* Stepper */
+    .stepper {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .stepper-btn {
+      appearance: none;
+      flex: 0 0 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid rgba(120, 23, 40, 0.28);
+      background: var(--blush-pale);
+      color: var(--red-deep);
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 1;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .stepper-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .stepper .text-input {
+      text-align: center;
+      font-weight: 600;
+      font-size: 16px;
+      padding: 10px 6px;
+    }
+
+    .field-note {
+      font-size: 11px;
+      color: var(--ink-muted);
+      margin: 5px 0 0;
+    }
+
+    .btn-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-top: 16px;
+    }
+
+    .btn {
+      width: 100%;
+      appearance: none;
+      border: 0;
+      border-radius: 12px;
+      padding: 13px 14px;
+      font-family: var(--sans);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      transition: transform 0.14s ease, opacity 0.14s ease;
+      touch-action: manipulation;
+    }
+
+    .btn svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      pointer-events: none;
+    }
+
+    .btn:active {
+      transform: scale(0.99);
+    }
+
+    .btn-primary {
+      background: linear-gradient(180deg, var(--red) 0%, var(--red-deep) 100%);
+      color: var(--ivory-pure);
+      box-shadow: 0 5px 14px rgba(90, 15, 28, 0.28);
+    }
+
+    .btn-secondary {
+      background: var(--blush-pale);
+      color: var(--red-deep);
+      border: 1px solid var(--blush-deep);
+    }
+
+    .btn-wa {
+      background: #1f6b47;
+      color: #ffffff;
+      box-shadow: 0 5px 14px rgba(31, 107, 71, 0.28);
+    }
+
+    .status-box {
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      line-height: 1.4;
+      display: none;
+    }
+
+    .status-box.is-visible { display: block; }
+    .status-box.is-ok {
+      background: #eef6f0;
+      border: 1px solid #96c5a3;
+      color: #1c4e2e;
+    }
+    .status-box.is-err {
+      background: #fdeeee;
+      border: 1px solid #dfa3a3;
+      color: #7a1c1c;
+    }
+
+    /* ================= FOOTER ================= */
+    .invite-footer {
+      text-align: center;
+      padding: 8px 10px 18px;
+      color: var(--blush-pale);
+    }
+
+    .footer-names {
+      font-family: var(--serif);
+      font-size: 15px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin: 0;
+      opacity: 0.9;
+    }
+
+    /* ================= CALENDAR MODAL ================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 900;
+      background: rgba(31, 5, 10, 0.72);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 14px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.22s ease, visibility 0.22s ease;
+    }
+
+    .modal-backdrop.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .modal-sheet {
+      width: 100%;
+      max-width: 336px;
+      max-height: 88dvh;
+      overflow-y: auto;
+      background: var(--ivory-pure);
+      border-radius: 22px;
+      padding: 20px 16px 18px;
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.45);
+      border: 2px solid var(--blush);
+      position: relative;
+      transform: translateY(16px);
+      transition: transform 0.24s ease;
+    }
+
+    .modal-backdrop.is-open .modal-sheet {
+      transform: translateY(0);
+    }
+
+    .modal-title {
+      font-family: var(--serif);
+      font-size: 25px;
+      font-weight: 700;
+      color: var(--red-deep);
+      margin: 0 0 4px;
+      text-align: center;
+    }
+
+    .modal-sub {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin: 0 0 16px;
+      text-align: center;
+    }
+
+    .modal-close {
+      appearance: none;
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: 1px solid rgba(120, 23, 40, 0.2);
+      background: var(--ivory);
+      color: var(--red-deep);
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <!-- Falling petals container (populated on envelope tap) -->
+  <div id="petalsLayer" class="petals-layer" aria-hidden="true"></div>
+
+  <!-- FIXED SEALED ENVELOPE COVER -->
+  <div id="coverOverlay" class="cover-overlay" role="dialog" aria-modal="true" aria-label="Sealed wedding invitation envelope">
+    <div class="cover-frame">
+      <!-- Hand-drawn botanical spray above envelope -->
+      <svg class="cover-floral-top" viewBox="0 0 180 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M90 36 C74 30, 52 24, 20 26 M90 36 C106 30, 128 24, 160 26" stroke="#ecc8c6" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M62 27 C56 17, 46 14, 38 16 C42 24, 52 27, 62 27Z" fill="#d69c9a" fill-opacity="0.35" stroke="#fbf6ee" stroke-width="0.9"/>
+        <path d="M118 27 C124 17, 134 14, 142 16 C138 24, 128 27, 118 27Z" fill="#d69c9a" fill-opacity="0.35" stroke="#fbf6ee" stroke-width="0.9"/>
+        <path d="M77 31 C73 20, 65 13, 57 12 C59 22, 67 28, 77 31Z" fill="#ecc8c6" fill-opacity="0.45" stroke="#fbf6ee" stroke-width="0.9"/>
+        <path d="M103 31 C107 20, 115 13, 123 12 C121 22, 113 28, 103 31Z" fill="#ecc8c6" fill-opacity="0.45" stroke="#fbf6ee" stroke-width="0.9"/>
+        <circle cx="90" cy="21" r="11" fill="#ecc8c6" stroke="#fbf6ee" stroke-width="1"/>
+        <path d="M84 21 C84 16, 94 14, 95 20 C96 25, 86 28, 84 22 C83 18, 91 17, 92 21" stroke="#781728" stroke-width="1.2" stroke-linecap="round"/>
+        <circle cx="32" cy="25" r="2.2" fill="#fbf6ee"/>
+        <circle cx="148" cy="25" r="2.2" fill="#fbf6ee"/>
+      </svg>
+
+      <button id="openEnvelopeBtn" class="envelope-btn" type="button" aria-label="Tap to open wedding invitation">
+        <div class="env-shadow">
+          <!-- Peeking ivory card inside envelope -->
+          <div class="env-letter" aria-hidden="true">
+            <div class="env-letter-line"></div>
+            <div class="env-letter-text">
+              Mohammed Aman
+              <span class="env-letter-script">weds.</span>
+              Kehqasha Bano
+            </div>
+          </div>
+
+          <!-- Left, right & bottom folded cut-paper flaps -->
+          <svg class="env-pocket" viewBox="0 0 308 212" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="leftFlap" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#f7ece4"/>
+                <stop offset="100%" stop-color="#ead7cb"/>
+              </linearGradient>
+              <linearGradient id="rightFlap" x1="1" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#fbf3ec"/>
+                <stop offset="100%" stop-color="#e8d4c8"/>
+              </linearGradient>
+              <linearGradient id="bottomFlap" x1="0" y1="1" x2="0" y2="0">
+                <stop offset="0%" stop-color="#f4e6db"/>
+                <stop offset="100%" stop-color="#fffaf3"/>
+              </linearGradient>
+            </defs>
+            <polygon points="0,0 162,110 0,212" fill="url(#leftFlap)" stroke="#dcc2b7" stroke-width="0.8"/>
+            <polygon points="308,0 146,110 308,212" fill="url(#rightFlap)" stroke="#dcc2b7" stroke-width="0.8"/>
+            <polygon points="0,212 154,96 308,212" fill="url(#bottomFlap)" stroke="#d9bbb0" stroke-width="1"/>
+            <polygon points="18,204 154,106 290,204" fill="none" stroke="#d69c9a" stroke-opacity="0.45" stroke-width="0.8"/>
+          </svg>
+
+          <!-- Animated top flap -->
+          <div class="env-flap" aria-hidden="true">
+            <svg class="env-flap-face" viewBox="0 0 308 132" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="topFlapGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#fffcf7"/>
+                  <stop offset="100%" stop-color="#f0ddd3"/>
+                </linearGradient>
+              </defs>
+              <polygon points="0,0 308,0 154,126" fill="url(#topFlapGrad)" stroke="#d4b5aa" stroke-width="1"/>
+              <polygon points="20,4 288,4 154,114" fill="none" stroke="#781728" stroke-opacity="0.18" stroke-width="0.9"/>
+            </svg>
+            <svg class="env-flap-face env-flap-back" viewBox="0 0 308 132" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="0,0 308,0 154,126" fill="#ecc8c6" stroke="#d69c9a" stroke-width="1"/>
+              <polygon points="22,4 286,4 154,112" fill="none" stroke="#781728" stroke-opacity="0.22" stroke-width="0.8" stroke-dasharray="3 3"/>
+            </svg>
+          </div>
+
+          <!-- Deep-red wax seal with drawn blossom -->
+          <div class="wax-seal" aria-hidden="true">
+            <svg viewBox="0 0 72 72" width="66" height="66" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M36 4 C43 3, 50 7, 56 12 C62 17, 67 24, 68 33 C69 42, 65 51, 58 57 C51 64, 42 68, 33 67 C24 66, 15 62, 10 54 C4 46, 3 36, 6 27 C9 18, 16 10, 25 6 C29 4.5, 32.5 4, 36 4Z" fill="#781728"/>
+              <circle cx="36" cy="36" r="24" fill="#631120" stroke="#a63649" stroke-width="1.4"/>
+              <circle cx="36" cy="36" r="20.5" stroke="#ecc8c6" stroke-opacity="0.55" stroke-width="0.9"/>
+              <path d="M36 24 C39 24, 41 27, 40 31 C44 30, 47 32, 47 35 C47 38, 44 40, 40 39 C41 43, 39 47, 36 47 C33 47, 31 43, 32 39 C28 40, 25 38, 25 35 C25 32, 28 30, 32 31 C31 27, 33 24, 36 24Z" fill="#ecc8c6" fill-opacity="0.88"/>
+              <circle cx="36" cy="35.5" r="3.4" fill="#781728"/>
+            </svg>
+          </div>
+        </div>
+      </button>
+
+      <p class="cover-hint">Tap the seal to open</p>
+    </div>
+  </div>
+
+  <!-- MAIN 360px INVITATION -->
+  <main class="phone-shell invite-main">
+    <!-- HERO: Layered cut-paper arch -->
+    <section class="paper-layer-blush" aria-label="Wedding invitation">
+      <div class="paper-layer-red-rim">
+        <div class="hero-card">
+          <!-- Top drawn botanical crest -->
+          <svg class="hero-flower-top" viewBox="0 0 200 66" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M100 50 C76 42, 48 34, 16 39 M100 50 C124 42, 152 34, 184 39" stroke="#781728" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M56 38 C50 26, 39 21, 29 22 C35 32, 46 37, 56 38Z" fill="#ecc8c6" stroke="#781728" stroke-width="0.9"/>
+            <path d="M144 38 C150 26, 161 21, 171 22 C165 32, 154 37, 144 38Z" fill="#ecc8c6" stroke="#781728" stroke-width="0.9"/>
+            <path d="M77 41 C72 25, 62 15, 50 13 C55 27, 65 36, 77 41Z" fill="#f7e4e2" stroke="#781728" stroke-width="0.9"/>
+            <path d="M123 41 C128 25, 138 15, 150 13 C145 27, 135 36, 123 41Z" fill="#f7e4e2" stroke="#781728" stroke-width="0.9"/>
+            <circle cx="100" cy="27" r="15" fill="#781728"/>
+            <circle cx="100" cy="27" r="11" fill="#962639" stroke="#f7e4e2" stroke-width="0.8"/>
+            <path d="M93 27 C93 21, 105 19, 107 26 C108 32, 96 35, 93 28 C91 23, 101 22, 102 27" stroke="#fbf6ee" stroke-width="1.2" stroke-linecap="round"/>
+            <circle cx="70" cy="34" r="5" fill="#d69c9a" stroke="#781728" stroke-width="0.8"/>
+            <circle cx="130" cy="34" r="5" fill="#d69c9a" stroke="#781728" stroke-width="0.8"/>
+            <circle cx="23" cy="37" r="2.2" fill="#781728"/>
+            <circle cx="177" cy="37" r="2.2" fill="#781728"/>
+          </svg>
+
+          <!-- Bottom left & right corner drawn flowers -->
+          <svg class="hero-corner-bl" viewBox="0 0 90 90" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M8 82 C16 62, 30 42, 54 24" stroke="#781728" stroke-opacity="0.55" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M26 56 C18 46, 17 34, 22 25 C31 33, 33 45, 26 56Z" fill="#ecc8c6" stroke="#781728" stroke-width="0.9"/>
+            <path d="M36 46 C46 44, 57 47, 65 53 C53 58, 43 56, 36 46Z" fill="#f7e4e2" stroke="#781728" stroke-width="0.9"/>
+            <circle cx="22" cy="72" r="10" fill="#d69c9a" stroke="#781728" stroke-width="0.9"/>
+            <path d="M17 72 C17 67, 25 66, 26 71 C27 75, 19 77, 17 72" stroke="#fbf6ee" stroke-width="1" stroke-linecap="round"/>
+            <circle cx="54" cy="24" r="3" fill="#781728"/>
+          </svg>
+          <svg class="hero-corner-br" viewBox="0 0 90 90" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M8 82 C16 62, 30 42, 54 24" stroke="#781728" stroke-opacity="0.55" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M26 56 C18 46, 17 34, 22 25 C31 33, 33 45, 26 56Z" fill="#ecc8c6" stroke="#781728" stroke-width="0.9"/>
+            <path d="M36 46 C46 44, 57 47, 65 53 C53 58, 43 56, 36 46Z" fill="#f7e4e2" stroke="#781728" stroke-width="0.9"/>
+            <circle cx="22" cy="72" r="10" fill="#d69c9a" stroke="#781728" stroke-width="0.9"/>
+            <path d="M17 72 C17 67, 25 66, 26 71 C27 75, 19 77, 17 72" stroke="#fbf6ee" stroke-width="1" stroke-linecap="round"/>
+            <circle cx="54" cy="24" r="3" fill="#781728"/>
+          </svg>
+
+          <p class="eyebrow">Nikah</p>
+
+          <h1 class="couple-names">
+          
+          
+          <span class="name-big">
+          Mohammad Aman
+          </span>
+
+          <span class="parent-name">
+          [S/O SARFARAZ ALI]
+          </span>
+
+       <span class="weds-word">weds.</span>
+
+       <span class="name-big">
+           Kehqasha Pari
+       </span>
+
+       <span class="parent-name">
+           [D/O MOHAMMED AKRAM]
+       </span>
+
+          </h1>
+
+          <div class="divider-floral" aria-hidden="true">
+            <span></span>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M12 3 C14 7, 17 10, 21 12 C17 14, 14 17, 12 21 C10 17, 7 14, 3 12 C7 10, 10 7, 12 3Z" fill="#ecc8c6" stroke="#781728" stroke-width="1"/>
+              <circle cx="12" cy="12" r="2.2" fill="#781728"/>
+            </svg>
+            <span></span>
+          </div>
+
+          <!-- Tappable Date: opens .ics / Google Calendar picker -->
+          <button type="button" class="tap-strip open-calendar-btn" aria-label="Save the wedding date 29 December 2026 at 9 PM">
+            <span class="strip-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="3" y="4" width="18" height="18" rx="3" stroke="#5a0f1c" stroke-width="1.9"/>
+                <line x1="16" y1="2" x2="16" y2="6" stroke="#5a0f1c" stroke-width="1.9" stroke-linecap="round"/>
+                <line x1="8" y1="2" x2="8" y2="6" stroke="#5a0f1c" stroke-width="1.9" stroke-linecap="round"/>
+                <line x1="3" y1="10" x2="21" y2="10" stroke="#5a0f1c" stroke-width="1.9"/>
+              </svg>
+            </span>
+            <span class="strip-body">
+              <span class="strip-title">29 December 2026</span>
+              <span class="strip-sub">Tuesday · 9:00 PM</span>
+            </span>
+            <span class="strip-pill">Save</span>
+          </button>
+
+          <!-- Tappable Venue: direct Google Maps link (fixed icon + no target="_blank" trap) -->
+          <a id="venueMapLink" class="tap-strip" href="https://maps.app.goo.gl/DLjARBFfza7FvnMR9?g_st=ac" rel="noopener noreferrer" aria-label="Open Gour House, Makrana in Google Maps">
+            <span class="strip-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C7.86 2 4.5 5.36 4.5 9.5C4.5 14.95 12 22 12 22C12 22 19.5 14.95 19.5 9.5C19.5 5.36 16.14 2 12 2Z" fill="#ecc8c6" stroke="#5a0f1c" stroke-width="1.8" stroke-linejoin="round"/>
+                <circle cx="12" cy="9.5" r="3" fill="#5a0f1c"/>
+              </svg>
+            </span>
+            <span class="strip-body">
+              <span class="strip-title">Gour House 🏡</span>
+              <span class="strip-sub">Makrana</span>
+            </span>
+            <span class="strip-pill">Maps</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SWIPE EVENT CARDS -->
+    <section class="paper-section" aria-label="Event cards">
+      <div class="section-head">
+        <span class="section-kicker">Event Details</span>
+        <h2 class="section-title">Nikah &amp; Venue</h2>
+      </div>
+
+      <div class="cards-wrap">
+        <div id="cardsTrack" class="cards-track" role="region" aria-label="Swipeable event cards">
+          <!-- Card 1: Nikah (Copy this block to add another event later) -->
+          <article class="event-card featured">
+            <span class="card-badge">Event</span>
+            <div>
+              <h3 class="event-name">Nikah</h3>
+              <p class="event-meta">29 December 2026</p>
+              <p class="event-time">Tuesday · 9:00 PM</p>
+            </div>
+            <button type="button" class="card-action open-calendar-btn">Add to Calendar</button>
+          </article>
+
+          <!-- Card 2: Venue -->
+          <article class="event-card">
+            <span class="card-badge">Venue</span>
+            <div>
+              <h3 class="event-name">Gour House 🏡</h3>
+              <p class="event-meta">Makrana</p>
+              <p class="event-time">Tap below for directions</p>
+            </div>
+            <a id="venueCardMapLink" class="card-action" href="https://maps.app.goo.gl/DLjARBFfza7FvnMR9?g_st=ac" rel="noopener noreferrer">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 2C7.86 2 4.5 5.36 4.5 9.5C4.5 14.95 12 22 12 22C12 22 19.5 14.95 19.5 9.5C19.5 5.36 16.14 2 12 2Z" stroke="#fffcf7" stroke-width="2" stroke-linejoin="round"/>
+                <circle cx="12" cy="9.5" r="2.6" fill="#fffcf7"/>
+              </svg>
+              Open Google Maps
+            </a>
+          </article>
+
+          <!-- Card 3: Save the Date -->
+          <article class="event-card">
+            <span class="card-badge">Save the Date</span>
+            <div>
+              <h3 class="event-name">29 · 12 · 2026</h3>
+              <p class="event-meta">Mohammed Aman weds. Kehqasha Bano</p>
+              <p class="event-time">9:00 PM</p>
+            </div>
+            <button type="button" class="card-action open-calendar-btn">.ics / Google Calendar</button>
+          </article>
+        </div>
+
+        <div class="deck-controls">
+          <button type="button" id="deckPrev" class="deck-arrow" aria-label="Previous card">‹</button>
+          <div id="deckDots" class="deck-dots" aria-label="Card indicators"></div>
+          <button type="button" id="deckNext" class="deck-arrow" aria-label="Next card">›</button>
+        </div>
+        <p class="swipe-hint">Swipe cards left or right</p>
+      </div>
+    </section>
+
+    <!-- RSVP SECTION (DIRECT TO WHATSAPP) -->
+    <section class="paper-section blush-surface" id="rsvp" aria-label="RSVP">
+      <div class="section-head">
+        <span class="section-kicker">Kindly Confirm</span>
+        <h2 class="section-title">RSVP on WhatsApp</h2>
+      </div>
+
+      <div class="rsvp-inner">
+        <form id="rsvpForm" novalidate>
+          <div class="field-group">
+            <label class="field-label" for="guestName">Full Name</label>
+            <input
+              id="guestName"
+              name="guestName"
+              class="text-input"
+              type="text"
+              autocomplete="name"
+              maxlength="80"
+              placeholder="its our pleasure to have you"
+              required
+            />
+          </div>
+
+          <div class="field-group">
+            <span class="field-label">Attending?</span>
+            <div class="choice-row" role="radiogroup" aria-label="Will you attend?">
+              <label class="choice-pill">
+                <input type="radio" name="attending" value="Yes" checked />
+                <span class="choice-face">Yes</span>
+              </label>
+              <label class="choice-pill">
+                <input type="radio" name="attending" value="No" />
+                <span class="choice-face">No</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="field-group" id="headCountGroup">
+            <label class="field-label" for="headCount">Head Count</label>
+            <div class="stepper">
+              <button type="button" id="countMinus" class="stepper-btn" aria-label="Decrease head count">−</button>
+              <input id="headCount" name="headCount" class="text-input" type="number" inputmode="numeric" min="1" max="50" value="1" />
+              <button type="button" id="countPlus" class="stepper-btn" aria-label="Increase head count">+</button>
+            </div>
+            <p class="field-note" id="headCountNote">Total people attending (including you).</p>
+          </div>
+
+          <div class="btn-stack">
+            <a id="waSendBtn" class="btn btn-wa" href="https://wa.me/918619973522" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 2.5C6.75 2.5 2.5 6.66 2.5 11.79C2.5 13.68 3.08 15.44 4.08 16.92L2.8 21.5L7.56 20.26C8.92 20.99 10.42 21.38 12 21.38C17.25 21.38 21.5 17.22 21.5 11.79C21.5 6.66 17.25 2.5 12 2.5Z" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M8.85 8.55C9.02 8.2 9.21 8.19 9.42 8.19C9.6 8.19 9.81 8.2 10 8.58C10.22 9.02 10.67 10.11 10.72 10.22C10.78 10.34 10.82 10.49 10.74 10.65C10.65 10.82 10.61 10.91 10.48 11.06C10.35 11.21 10.22 11.34 10.1 11.49C9.97 11.63 9.83 11.79 9.99 12.06C10.15 12.33 10.7 13.21 11.52 13.93C12.56 14.84 13.43 15.13 13.71 15.26C13.99 15.39 14.16 15.37 14.32 15.18C14.49 14.99 15.01 14.39 15.2 14.12C15.39 13.85 15.57 13.89 15.83 13.99C16.09 14.08 17.46 14.74 17.74 14.88C18.02 15.02 18.21 15.08 18.28 15.2C18.35 15.32 18.35 15.89 18.11 16.55C17.87 17.21 16.71 17.82 16.17 17.88C15.65 17.95 15.04 18.02 13.06 17.22C10.71 16.27 9.19 13.88 9.07 13.72C8.95 13.56 8.12 12.48 8.12 11.35C8.12 10.22 8.71 9.67 8.85 8.55Z" fill="#ffffff"/>
+              </svg>
+              Send RSVP on WhatsApp
+            </a>
+            <p class="field-note" style="text-align:center;margin-top:0;">Opens WhatsApp directly with your details pre-filled.</p>
+          </div>
+        </form>
+
+        <div id="rsvpStatus" class="status-box" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="invite-footer">
+      <p class="footer-names">Mohammed Aman · Kehqasha Bano</p>
+    </footer>
+  </main>
+
+  <!-- CALENDAR PICKER MODAL -->
+  <div id="calendarModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="calendarTitle">
+    <div class="modal-sheet">
+      <button type="button" class="modal-close" data-close="calendarModal" aria-label="Close">×</button>
+      <h2 id="calendarTitle" class="modal-title">Save the Date</h2>
+      <p class="modal-sub">Tuesday, 29 December 2026 · 9:00 PM · Gour House, Makrana</p>
+      <div class="btn-stack">
+        <button type="button" id="downloadIcsBtn" class="btn btn-primary">Download .ics (Apple / Phone)</button>
+        <a id="googleCalLink" class="btn btn-secondary" href="#" rel="noopener noreferrer">Add to Google Calendar</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* ============ CONFIGURATION ============ */
+      var WHATSAPP_NUMBER = "918619973522";
+      var MAPS_URL = "https://www.google.com/maps/search/?api=1&query=Gour+House%2C+Makrana";
+
+      // 29 December 2026, 9:00 PM IST = 15:30 UTC
+      // Calendar apps require an end time; default is a 1-hour slot (10:00 PM IST = 16:30 UTC)
+      var EVENT_TITLE = "Nikah - Mohammed Aman weds. Kehqasha Bano";
+      var EVENT_LOCATION = "Gour House, Makrana";
+      var START_UTC = "20261229T153000Z";
+      var END_UTC = "20261229T163000Z";
+
+      /* Ensure both Google Maps links always hold the exact URL */
+      var venueMapLink = document.getElementById("venueMapLink");
+      var venueCardMapLink = document.getElementById("venueCardMapLink");
+      if (venueMapLink) venueMapLink.setAttribute("href", MAPS_URL);
+      if (venueCardMapLink) venueCardMapLink.setAttribute("href", MAPS_URL);
+
+      /* ============ COVER ENVELOPE + FALLING PETALS ============ */
+      var coverOverlay = document.getElementById("coverOverlay");
+      var openEnvelopeBtn = document.getElementById("openEnvelopeBtn");
+      var petalsLayer = document.getElementById("petalsLayer");
+      var envelopeOpened = false;
+
+      function spawnPetals(count) {
+        petalsLayer.classList.add("is-active");
+        var colors = ["#781728", "#962639", "#ecc8c6", "#d69c9a", "#fbf6ee"];
+        var ns = "http://www.w3.org/2000/svg";
+        for (var i = 0; i < count; i++) {
+          var wrap = document.createElement("div");
+          wrap.className = "petal";
+          var leftPct = Math.random() * 100;
+          var size = 14 + Math.random() * 14;
+          var drift = (Math.random() - 0.5) * 140;
+          var rot = (Math.random() > 0.5 ? 1 : -1) * (160 + Math.random() * 280);
+          var dur = 2.4 + Math.random() * 1.9;
+          var delay = Math.random() * 0.75;
+          var color = colors[Math.floor(Math.random() * colors.length)];
+
+          wrap.style.left = leftPct.toFixed(1) + "%";
+          wrap.style.setProperty("--drift", drift.toFixed(0) + "px");
+          wrap.style.setProperty("--rot", rot.toFixed(0) + "deg");
+          wrap.style.setProperty("--dur", dur.toFixed(2) + "s");
+          wrap.style.setProperty("--delay", delay.toFixed(2) + "s");
+          wrap.style.setProperty("--scale", (0.85 + Math.random() * 0.45).toFixed(2));
+
+          var svg = document.createElementNS(ns, "svg");
+          svg.setAttribute("width", String(Math.round(size)));
+          svg.setAttribute("height", String(Math.round(size * 1.15)));
+          svg.setAttribute("viewBox", "0 0 24 28");
+          var path = document.createElementNS(ns, "path");
+          path.setAttribute("d", "M12 2 C19 6, 22 14, 18 22 C15 26, 9 26, 6 22 C2 14, 5 6, 12 2Z");
+          path.setAttribute("fill", color);
+          path.setAttribute("fill-opacity", "0.92");
+          svg.appendChild(path);
+          wrap.appendChild(svg);
+          petalsLayer.appendChild(wrap);
+        }
+
+        window.setTimeout(function () {
+          while (petalsLayer.firstChild) {
+            petalsLayer.removeChild(petalsLayer.firstChild);
+          }
+          petalsLayer.classList.remove("is-active");
+        }, 5400);
+      }
+
+      openEnvelopeBtn.addEventListener("click", function () {
+        if (envelopeOpened) return;
+        envelopeOpened = true;
+        coverOverlay.classList.add("is-open");
+        spawnPetals(34);
+        window.setTimeout(function () {
+          coverOverlay.classList.add("is-hidden");
+        }, 1050);
+        window.setTimeout(function () {
+          coverOverlay.style.display = "none";
+        }, 1850);
+      });
+
+      /* ============ MODAL ============ */
+      function openModal(id) {
+        var el = document.getElementById(id);
+        if (el) el.classList.add("is-open");
+      }
+
+      function closeModal(id) {
+        var el = document.getElementById(id);
+        if (el) el.classList.remove("is-open");
+      }
+
+      document.querySelectorAll("[data-close]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          closeModal(btn.getAttribute("data-close"));
+        });
+      });
+
+      document.querySelectorAll(".modal-backdrop").forEach(function (backdrop) {
+        backdrop.addEventListener("click", function (ev) {
+          if (ev.target === backdrop) backdrop.classList.remove("is-open");
+        });
+      });
+
+      /* ============ CALENDAR (.ics & Google Calendar) ============ */
+      var googleCalLink = document.getElementById("googleCalLink");
+      googleCalLink.href =
+        "https://calendar.google.com/calendar/render?action=TEMPLATE" +
+        "&text=" + encodeURIComponent(EVENT_TITLE) +
+        "&dates=" + encodeURIComponent(START_UTC + "/" + END_UTC) +
+        "&location=" + encodeURIComponent(EVENT_LOCATION) +
+        "&details=" + encodeURIComponent("Google Maps: " + MAPS_URL);
+
+      document.querySelectorAll(".open-calendar-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          openModal("calendarModal");
+        });
+      });
+
+      function escapeIcs(text) {
+        return String(text || "")
+          .replace(/\\/g, "\\\\")
+          .replace(/;/g, "\\;")
+          .replace(/,/g, "\\,")
+          .replace(/\r?\n/g, "\\n");
+      }
+
+      document.getElementById("downloadIcsBtn").addEventListener("click", function () {
+        var nowUtc = new Date().toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
+        var ics = [
+          "BEGIN:VCALENDAR",
+          "VERSION:2.0",
+          "PRODID:-//Mohammed Aman Kehqasha Bano//Wedding Invite//EN",
+          "CALSCALE:GREGORIAN",
+          "METHOD:PUBLISH",
+          "BEGIN:VEVENT",
+          "UID:nikah-20261229-aman-kehqasha@invite",
+          "DTSTAMP:" + nowUtc,
+          "DTSTART:" + START_UTC,
+          "DTEND:" + END_UTC,
+          "SUMMARY:" + escapeIcs(EVENT_TITLE),
+          "LOCATION:" + escapeIcs(EVENT_LOCATION),
+          "DESCRIPTION:" + escapeIcs("Google Maps: " + MAPS_URL),
+          "END:VEVENT",
+          "END:VCALENDAR"
+        ].join("\r\n");
+
+        var blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement("a");
+        a.href = url;
+        a.download = "nikah-mohammed-aman-kehqasha-bano.ics";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        window.setTimeout(function () {
+          URL.revokeObjectURL(url);
+        }, 4000);
+        closeModal("calendarModal");
+      });
+
+      /* ============ SWIPE EVENT CARDS ============ */
+      var track = document.getElementById("cardsTrack");
+      var deckDots = document.getElementById("deckDots");
+      var cards = Array.prototype.slice.call(track.querySelectorAll(".event-card"));
+      var activeIndex = 0;
+
+      cards.forEach(function (_, idx) {
+        var dot = document.createElement("button");
+        dot.type = "button";
+        dot.className = "deck-dot" + (idx === 0 ? " is-active" : "");
+        dot.setAttribute("aria-label", "Go to card " + (idx + 1));
+        dot.addEventListener("click", function () {
+          scrollToCard(idx);
+        });
+        deckDots.appendChild(dot);
+      });
+
+      function updateDots(index) {
+        activeIndex = index;
+        var allDots = deckDots.querySelectorAll(".deck-dot");
+        allDots.forEach(function (d, i) {
+          d.classList.toggle("is-active", i === index);
+        });
+      }
+
+      function scrollToCard(index) {
+        var clamped = Math.max(0, Math.min(cards.length - 1, index));
+        var target = cards[clamped];
+        if (!target) return;
+        track.scrollTo({
+          left: target.offsetLeft - (track.clientWidth - target.clientWidth) / 2,
+          behavior: "smooth"
+        });
+        updateDots(clamped);
+      }
+
+      track.addEventListener("scroll", function () {
+        var center = track.scrollLeft + track.clientWidth / 2;
+        var closest = 0;
+        var minDist = Infinity;
+        cards.forEach(function (card, idx) {
+          var cardCenter = card.offsetLeft + card.clientWidth / 2;
+          var dist = Math.abs(center - cardCenter);
+          if (dist < minDist) {
+            minDist = dist;
+            closest = idx;
+          }
+        });
+        updateDots(closest);
+      }, { passive: true });
+
+      document.getElementById("deckPrev").addEventListener("click", function () {
+        scrollToCard(activeIndex - 1);
+      });
+      document.getElementById("deckNext").addEventListener("click", function () {
+        scrollToCard(activeIndex + 1);
+      });
+
+      /* ============ DIRECT WHATSAPP RSVP (NO GOOGLE SHEETS, NO window.open) ============ */
+      var rsvpForm = document.getElementById("rsvpForm");
+      var guestNameInput = document.getElementById("guestName");
+      var headCountInput = document.getElementById("headCount");
+      var headCountNote = document.getElementById("headCountNote");
+      var countMinus = document.getElementById("countMinus");
+      var countPlus = document.getElementById("countPlus");
+      var waSendBtn = document.getElementById("waSendBtn");
+      var rsvpStatus = document.getElementById("rsvpStatus");
+
+      function getAttending() {
+        var checked = rsvpForm.querySelector('input[name="attending"]:checked');
+        return checked ? checked.value : "Yes";
+      }
+
+      function showStatus(kind, message) {
+        rsvpStatus.className = "status-box is-visible is-" + kind;
+        rsvpStatus.textContent = message;
+      }
+
+      function clearStatus() {
+        rsvpStatus.className = "status-box";
+        rsvpStatus.textContent = "";
+      }
+
+      function readFormData(showErrors) {
+        var name = guestNameInput.value.trim().replace(/\s+/g, " ");
+        if (!name) {
+          if (showErrors) {
+            showStatus("err", "Please enter your name first.");
+            guestNameInput.focus();
+          }
+          return null;
+        }
+        var attending = getAttending();
+        var guests = 0;
+        if (attending === "Yes") {
+          guests = parseInt(headCountInput.value, 10);
+          if (isNaN(guests) || guests < 1 || guests > 50) {
+            if (showErrors) {
+              showStatus("err", "Please enter a head count between 1 and 50.");
+              headCountInput.focus();
+            }
+            return null;
+          }
+        }
+        return { name: name, attending: attending, guests: guests };
+      }
+
+      function buildWaHref(data) {
+        var text =
+          "Hey Aman & Kehqasha! ❤️\n" +
+          "I’m so excited to be a part of your Nikah ceremony! Honestly, I couldn’t be happier for you both. Can’t wait to celebrate your special day with you. 🥹✨\n" +
+          "Lots of love and best wishes! ❤️\n\n" +
+          "RSVP - Mohammed Aman weds. Kehqasha Bano\n" +
+          "Date: 29 December 2026, 9:00 PM\n" +
+          "Name: " + data.name + "\n" +
+          "Attending: " + data.attending + "\n" +
+          "Head Count: " + data.guests;
+        return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text);
+      }
+
+      function syncWaHref() {
+        var data = readFormData(false);
+        if (data) {
+          waSendBtn.setAttribute("href", buildWaHref(data));
+        } else {
+          waSendBtn.setAttribute("href", "https://wa.me/" + WHATSAPP_NUMBER);
+        }
+      }
+
+      function syncAttendanceUI() {
+        var isYes = getAttending() === "Yes";
+        headCountInput.disabled = !isYes;
+        countMinus.disabled = !isYes;
+        countPlus.disabled = !isYes;
+        if (!isYes) {
+          headCountInput.value = "0";
+          headCountNote.textContent = "Head count is set to 0 for No replies.";
+        } else {
+          if (Number(headCountInput.value) < 1) headCountInput.value = "1";
+          headCountNote.textContent = "Total people attending (including you).";
+        }
+        syncWaHref();
+      }
+
+      guestNameInput.addEventListener("input", function () {
+        clearStatus();
+        syncWaHref();
+      });
+
+      headCountInput.addEventListener("input", function () {
+        clearStatus();
+        syncWaHref();
+      });
+
+      rsvpForm.querySelectorAll('input[name="attending"]').forEach(function (radio) {
+        radio.addEventListener("change", function () {
+          clearStatus();
+          syncAttendanceUI();
+        });
+      });
+
+      countMinus.addEventListener("click", function () {
+        var v = parseInt(headCountInput.value, 10) || 1;
+        headCountInput.value = String(Math.max(1, v - 1));
+        syncWaHref();
+      });
+
+      countPlus.addEventListener("click", function () {
+        var v = parseInt(headCountInput.value, 10) || 1;
+        headCountInput.value = String(Math.min(50, v + 1));
+        syncWaHref();
+      });
+
+      waSendBtn.addEventListener("click", function (ev) {
+        var data = readFormData(true);
+        if (!data) {
+          ev.preventDefault();
+          return;
+        }
+        waSendBtn.setAttribute("href", buildWaHref(data));
+        showStatus("ok", "Opening WhatsApp with your RSVP (" + data.name + ", " + data.attending + ", head count: " + data.guests + ")...");
+      });
+
+      rsvpForm.addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        var data = readFormData(true);
+        if (!data) return;
+        waSendBtn.setAttribute("href", buildWaHref(data));
+        showStatus("ok", "Ready! Tap \"Send RSVP on WhatsApp\" above to send.");
+      });
+
+      syncWaHref();
+    })();
+  </script>
+</body>
+</html>
